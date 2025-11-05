@@ -1,0 +1,101 @@
+Prompt Engineering
+
+Introduction to prompt engineering
+-Prompt engineering is the process of crafting text prompts that can help an LLM to generate more accurate, consistent and creative output 
+-Prompts are input instructions or cues that shape the LLm's Response
+-Engineering means designing and crafting the prompt to get the best result
+-Prompt engineering is an iterative process (Idea - prompt - result -test or feedback - Idea)
+
+
+Types
+Open Ended prompt
+-Encourages the model to generate creative and diverse response
+-Useful for brainstorming, creative writing, generating ideas and exploring the models imagination
+-Eg create a dialogue between a time traveling scientist and a nigerian priest
+
+CLosed Prompts
+-Restrict response to specific formats, categories or criteria
+-Ideal for tasks requiring structured output, factual information or adhering to specific guidelines
+-EG list the top 5 benefits of being a registered member of data science nigeria.
+
+
+component of a good prompt
+-COntext: additional context that can steer the model to better repsonse
+instruction: A specific task or instruction you want the model to perform
+-input data: the input or question we are interested in finding a response for
+-Output indicator: The type or format of the output.
+
+
+How to write a good prompt
+- Define the goal - be specific with what you want LLM to do
+- Specify the format: define the format you want your output to be.
+- create a role - Assign Chatgpt a role to let it process your request from that specific point of view. Eg act as a data analyst, act as a public speaker.
+- Clarify who the audience is - specify the demographics to help tailor the llms response.
+- Give context provide every possible information to the LLM to help it understand the purpose of your request.
+- give examples
+- specify the style and tone
+- define the scope
+- Apply restrictions and boundaries
+
+Prompt pattern
+-personal pattern: Act as X
+- Audience persona pattern - Explain X to me,  Assume I'm
+- Data and visualisation generation - generate data and visuallizaton
+- Recipe Pattern: I need to perform steps: provide a complete sequence of steps fom mr
+- Template
+
+
+Use cases
+- Content generation
+- Customer Support and Engagement
+- Data Analysis and Science
+- Code Generation and software development
+- Machine translation
+- Sentiment Analysis
+- Research and informtion Retrieval: Text Summarization
+
+Ethical Considerations
+- Guard against bias instuctions
+- Content sensitivity: Aviod uploading private documents
+- Carefully review prompt to prevent generating inappropriate conent
+- Respect privacy
+- Avoid misinformation.
+
+
+
+Emerging Trends, best practices and career oppurtunities in Artificial Intelligence
+- LLM finetuning
+- Prompt engineering
+- Cybersecurity
+- Climate Change
+- Applying AI to different industries
+
+
+AI Safety and Trust
+- Fairness
+- Reliability and safety
+- Privacy and Security
+- Inclusiveness
+- Transparency
+- Accountability
+
+AI RISK
+-data bias and skewness
+- limited interpretability of models
+- unfairness from moddel/data bias
+- adversarial attacks
+- ungrounded output and errors
+- jailbreak and prompt injection attacks
+- Harmful content and code
+- Infringement claims
+- Manipulation and human-like behaviour
+- Ungrounded outputs and errors
+- jailbreaks and prompt injection attacks
+- harmful content and code
+- infringement claims
+- manipulations and human-like behavior
+
+Generative AI introduces new risks
+
+
+Model Performance: Finetuning Large language models

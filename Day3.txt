@@ -1,0 +1,97 @@
+Data Analytics in Financial Institutions
+
+Process
+Collecting, analysing, interpreting and integrating
+
+Use case
+Customer experience
+Decision making
+risk management
+operational efficiency
+Business Strategy
+
+Data source
+-Customer personal data
+- Transactions data
+- Companies financial information(balance sheets, stock prices
+-Local and international trade data
+- Market geospatial
+-Micro and macro economic data
+
+How to get data
+- Customer and staff onboarding
+- Customer transaction
+- Operational data
+- Marketing / promotions data
+- Company Annual Statements
+ - External data sources (Bloomberg, capital IQ, National bureau of statistics, news and circular)
+
+Enterprise Data Acquisition, Credit commitee
+
+Customer life cycle
+- Customer acquistion (metrics: monthly customer aquisiton run rate) hyperperosnalised offers,  customer retargeting propensity to buy scoring, channel mapping, cuatomer retargeting
+- credit decision (metrics: Credit - approval turnaround time % of application approval) price optimization, fraud prevention, limit assessment, credit approval
+- Investment decision (metrics: fund performance against benchmarks)
+- Monitoring and collections (metrics: average days past due, non performing assests)
+- Deepening relationships (metrics: Deposit AUM attrition rate, products per customer) Intelligent offers churn reduction channel propensity growing transactions with leads Fatigue rule engine
+- Smart Continous customer engagement (Net promoter score, cost of servicing) Personalized AI led financial advisor service, Dynamic customer routing, real time recommendtion engine, ai enabled agent review and training)
+
+
+Start with data quality and governance together
+- Establish data ownership structure ( Define clear roles and responsibility for data)
+- data validation and verification ( Drive programmes that will operationalize "operations data cleanliness from source" and ensure data quality through regular monitoring and reporting processes)
+- data standardiztion (Standardize data formats to facilitate integration and analysis)
+- establist model risk management (Establish governance and validation proccesses for analytical models (Statistics can lie, correllation not causation)), Skill up risk/audit team on the ethical considerations in data usage. They may get over-do if not trained
+
+The ealier you remove silos the better
+- Build  Centralized data repository (Data warehouse, data lake) Ask this question aas well as team structure and flow
+- Have a centralized view of data from ERP, CRM,  Trasactions in core,  channels of engagements, (Apps, webs, call centres, Branches etc)
+- Know about data anyonimization which is close to encryption.
+
+Consider cloud economics before moving to the cloud
+
+Data Security, privacy and compliance
+- data request process and approval levels (How is the data request process and IAM approval levels within the organization)
+- data encryption
+- Risk based access control and mechanicsm
+
+Democritize EDA in your organization
+
+Collaboration and communication
+- cross funtional collaboration with data analyst, business stakeholders and it
+- Stakeholder engagement to ensure data analytics aligns with business objectives
+- effective communication
+
+Art of maximizing the work  "NOT DONE"
+- There will be many requests when you gain momentum, learn to decide on what is worth the efforts of the analyics team
+- pratice effective priotization
+- determine the business value and feasibility****
+- relationships btw calculate risk, likely wins marginal gains selective excaptiions. Focus on likley wins which offers high feasibility
+ and business value.
+
+
+Olutoyin OGUMOLA
+Head data and analytics, stanbic ibtc
+
++2347031971904
+danieltoyin@gmail.com
+
+Basic knowledge of data science
+passion
+projects
+portfolio
+pratical knowledge
+
+go to source, look at metadate
+
+Questions for interview?
+What does the team structure look like and how does it tie into the bank as a whole?
+Does the organization have a central data repository (data warehouse or data lake)
+How is the data request process and approval levels within the organization?
+
+#Lang Chain
+Utilizing Retrival Augumented Generation (RAG) in utilizing LLMs to solve problems
+content recall, precision, faithfullness, correctness  
+
+info@boazintegrated.com
+send your CV with the title DSN AI Bootcamp 2024

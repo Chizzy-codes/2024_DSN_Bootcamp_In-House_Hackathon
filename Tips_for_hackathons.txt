@@ -1,0 +1,37 @@
+Drop useless features which have a very low probability for generalizing and high bias (using domain, statistical or research knowledge) like 
+- id
+- sex
+This helps to remove noise. We can also employ the use of various feature selection methods like
+- F-score, 
+- mutual information score, 
+- Chi-square score. 
+
+try multiple versions of different base algorithms as many as possible to see which 2 or 3 gives the best results
+
+try getting rid of outliers by binning, using custom features or PCA
+
+try seeing the effects of different feature engineering libraries like
+- featuretools
+- TSFresh conda install tsfresh
+- Featurewiz conda install conda-forge::featurewiz
+- PyCaret conda install pycaret
+- Feature Engine conda install conda-forge::feature_engine
+- AutoFeat pip install autofeat
+conda install xgboost catboost lightgbm rgf_python pandas_profiling scikit-optimize featuretools tsfresh featurewiz pycaret feature_engine autofeat
+
+try using RFECV to see results
+
+Use Stratified Kfold for final training
+
+Use crossvalidation or crossval score for final model evaluation
+
+Make sure the models are generalizable
+
+Rmse and R2(squared) for regression.
+F1 score, roc_auc_score, accuracy, precision, recall, classification report 
+
+
+In House Hackathon
+Look for other alternative comparative models to the google/mt5-small huggingface model
+Look for more training data (Eg bible in english - bible in yourba)etc, wikipedia
+Look for how best to finetune these small models

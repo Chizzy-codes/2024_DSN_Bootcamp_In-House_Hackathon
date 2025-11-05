@@ -1,0 +1,162 @@
+Rethe Reseach Writing
+
+Research should be 
+- Specific and  focused (Structured logically and have clear objectives)
+- Have clear variables
+- Should show a relationship
+- Should have a clear method of application
+- Should be generalizable
+- The simpler the better
+- Should be accurate
+- Should be impartial
+- Should be impactful to you and the people around you
+
+Introduction Contents
+- State the problem (globally)
+- Review relevant literature, studies and work done in that area
+- State your findings and references
+- State your hypothesis and the major contribution of the paper
+- Show how your paper differs from a previously published studies (Papers)
+
+Data Presentation
+- Highlight patterns or lack of patterns
+- Use line graphs for continuous data
+- Use bar graphs for categorical data.
+
+Paper Summarization
+- Read the abstract and conclusion
+- Use tools like ChatGPT for paper summarization.
+
+
+Cloud for data science (Mr Busari)
+
+Why cloud for data science
+- Scalability
+- Flexibility
+- Cost-efficiency
+- Security
+- Shift from on-premise to cloud
+
+Key component
+Data Ingestion
+Data Storage
+Data Transformation
+Model training
+Data Analysis and Visualization
+
+Accuracy, Completeness, 
+
+Ideal data science architecture
+- Centralized Data Repository
+- Data lakes
+- Data warehouse
+- Security
+- Data Governance
+
+Learn about the medalion architecture
+- Ingestion
+- Tagging, masking, tokenization
+- Standardization, validation, filtering
+- Aggregation, analytics and reporting data store, analytics service
+- ML/AI, PowerBI
+
+Check out the Great Expectation Framework for data migration
+
+
+
+Finetuning large language models
+The task of LLM is to estimate the probability of a corpus
+
+Masked language model: Bert
+- This is a bidirectional masked trained on both left and right context
+- Good in next sentence prediction
+- Requires available dataset for fine-tuning
+
+ELECTRA
+- Discriminator for replaced token detection 
+
+Large language distillation
+- Scaling down llms to smaller sized
+
+Multimodal Adaption finetuning
+
+ENcoder-Decoder T5
+- Every task can be cast as text generation task
+- Uses both encoder and decoder
+- train on 750GB of text
+
+Decoder only language model: GPT, GPT-2, GPT-3, GPT-4
+- Transformer  model
+- Trained on large sized data size
+- Achieved impressive performance on difficult tasks
+
+
+Instruction Tuning
+- Very effective
+
+Instruction from human feedback: A game changer
+- RLHF
+- Example (took GPT-3 to ChatGPT)
+
+
+
+
+Dr Kirk Borne
+
+Data ai synergy: Age of context
+The age of innovation at the edge
+The age of generative AI
+The age of creative possibilities
+
+- AI takes data to insights to action to value
+
+Applications
+- Image understanding (Image/Video Content labelling, tagging, captioning, curation, search, recognition self driving) 
+- Language understanding and generation (Sentiment detection and analysis, context analysis, content analytics)
+- Context understanding ()
+
+- Contextual intelligence is the key to ai value****
+
+Context in AI and data science is other data about your data otherwise called Context data science or metadata
+
+actionable insights and intelligence are derived from multiple diverse data sources.
+
+AI Value CHain
+- from Sensors (data collection)
+- to sentinels (Machine learning)
+- to sense making (data science)
+- to cents (actionable information, data products)
+
+Categories od actionable insights discovery
+- Class/ category discovery
+- COrrelation discovery (trends, dependencies, causal relationships and patterns)
+- Outlier/anomaly/novelty/ surprise discovery
+- Association (or link) Discovery (Graph and network analytics)
+
+5 dmensionn of analytics
+descriptive (hindsight)
+Diagonistic (insight)
+predictive (forcast)
+presciptice (optimization)
+- cognitive (generating new questions from data)
+
+Important contextual data can easily be hidden
+- other data matters
+- context matters
+
+Edge is anywhere data is collected, inferences/decision asre made and where actions are taken
+- in many cases it is decentralized and autonomous
+- eg robotics, ar, vr, autonomous vehicles, nanotech, etc
+
+Retrieval Augumented Generation
+Used to make generative ai, llm etc better using knowledge graphs
+
+COmpetencies, Components and concepts for creative generative ai
+- Foundations and basics
+- Vectors and vector embeddings
+- conditional probabilities
+- graphs and knowledge graphs (The natural data structure of the world)
+- applications
+- llms and productivity tools
+
+dataleadership.biz to download slides
